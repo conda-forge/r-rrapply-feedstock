@@ -3,7 +3,7 @@
 
 package:
   name: r-rrapply
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5f3af171b0aa02643b68c23e32abb95a47553401ad273501b3c8407941bb07e1
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
